@@ -10,9 +10,10 @@ Releasing the app, right now manual, maybe ill add codemagic soon
 
 ## Create a Github release
 1. [DRAFT RELEASE](https://github.com/javaplus/mad_scientist_app/releases/new)
-2. Tag the app for the version e.g: `v1.0.0`
-3. Name the release e.g: `Release 1.0.0`
-4. Drag the following to the release:
+1. Tag the app for the version e.g: `v1.0.0`
+1. Name the release e.g: `Release 1.0.0`
+1. Drag the following to the release:
    - `build/ios/ipa/mad_scientist_app.ipa`
    - `build/app/outputs/apk/release/app-release.apk`
    - `build/web/Archive.zip`
+1. Copy the contents of `build/web` to `docs/app`
