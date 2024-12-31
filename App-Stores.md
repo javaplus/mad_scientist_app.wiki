@@ -1,9 +1,9 @@
 # Store Photos
 Preview images are required for the following device sizes.
-- iPhone 6.9"
-- iPad 13"
+- **iPhone 6.9"**  
+  Take images using a real device and Xcodes capability to take screenshots
+- **iPad 13"**
+  Use Chrome web tools to render an iPad Pro (1024x1366)
 - Android 16x9
 
 Utilizing https://appscreens.com/ to generate the screen captures, with surrounding text.
-
-1. TODO
