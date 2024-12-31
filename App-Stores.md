@@ -9,5 +9,9 @@ Use https://appscreens.com/ to generate the screen captures, with surrounding te
 
 
 ## Google Play Listings Graphics
-Use https://www.appicon.co/ to generate
+
+- **App Icon**
+  Drag the app icon in `assets/icons` into https://www.appicon.co/ to generate
+- **Feature Graphic**
+  User https://hotpot.ai/design/google-play-feature-graphic?id=1ATYlqrGkzCh_1024_500
 
